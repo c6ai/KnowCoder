@@ -103,7 +103,7 @@ multidict==6.0.4
 multiprocess==0.70.15
 murmurhash==1.0.10
 nbclient==0.9.0
-nbconvert==7.12.0
+nbconvert==7.17.0
 nbformat==5.9.2
 nest-asyncio==1.5.8
 networkx==3.2.1
